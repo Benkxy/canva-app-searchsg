@@ -8,7 +8,7 @@
     "website": "https://benkxy.github.io"
   },
   "launch": {
-    "url": "https://your-hosted-url.com/index.html"
+    "url": "https://benkxy.github.io/canva-app-searchsg/"
   },
   "capabilities": [
     "CANVAS_UI",
