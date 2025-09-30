@@ -1,0 +1,17 @@
+{
+  "id": "searchsg-widget",
+  "apiVersion": "1.0",
+  "name": "SearchSG Search Bar",
+  "description": "Embed the Singapore Search.gov.sg search bar into Canva designs.",
+  "publisher": {
+    "name": "Ben",
+    "website": "https://benkxy.github.io"
+  },
+  "launch": {
+    "url": "https://your-hosted-url.com/index.html"
+  },
+  "capabilities": [
+    "CANVAS_UI",
+    "WEBSITE"
+  ]
+}
